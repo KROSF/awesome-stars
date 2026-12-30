@@ -2,18 +2,19 @@
 
 > My GitHub stars, grouped by language. Updated daily by [a GitHub Actions workflow](.github/workflows/workflow.yml).
 
-![Total](https://img.shields.io/badge/Total-708-green.svg)
-![Updated](https://img.shields.io/badge/Updated-2026--12--20-blue.svg)
+![Total](https://img.shields.io/badge/Total-709-green.svg)
+![Updated](https://img.shields.io/badge/Updated-2026--12--30-blue.svg)
 
 ## Contents
 
 - [Recently starred](#recently-starred)
-- Languages: [C](#c) (5) · [C#](#c-1) (1) · [C++](#c-2) (7) · [Clojure](#clojure) (1) · [CMake](#cmake) (2) · [CSS](#css) (4) · [Dart](#dart) (3) · [Dockerfile](#dockerfile) (4) · [Elixir](#elixir) (1) · [Go](#go) (122) · [Haskell](#haskell) (1) · [HCL](#hcl) (2) · [HTML](#html) (8) · [Java](#java) (5) · [JavaScript](#javascript) (84) · [Jupyter Notebook](#jupyter-notebook) (1) · [Kotlin](#kotlin) (17) · [Lua](#lua) (3) · [Makefile](#makefile) (2) · [MDX](#mdx) (5) · [Mustache](#mustache) (1) · [Objective-C](#objective-c) (1) · [PHP](#php) (9) · [Python](#python) (32) · [Ruby](#ruby) (1) · [Rust](#rust) (72) · [SCSS](#scss) (2) · [Shell](#shell) (12) · [Starlark](#starlark) (1) · [Swift](#swift) (27) · [TeX](#tex) (1) · [TypeScript](#typescript) (241) · [Vim Script](#vim-script) (1) · [Vue](#vue) (3) · [Other](#other) (26)
+- Languages: [C](#c) (5) · [C#](#c-1) (1) · [C++](#c-2) (7) · [Clojure](#clojure) (1) · [CMake](#cmake) (2) · [CSS](#css) (4) · [Dart](#dart) (3) · [Dockerfile](#dockerfile) (4) · [Elixir](#elixir) (1) · [Go](#go) (122) · [Haskell](#haskell) (1) · [HCL](#hcl) (2) · [HTML](#html) (8) · [Java](#java) (5) · [JavaScript](#javascript) (84) · [Jupyter Notebook](#jupyter-notebook) (1) · [Kotlin](#kotlin) (18) · [Lua](#lua) (3) · [Makefile](#makefile) (2) · [MDX](#mdx) (5) · [Mustache](#mustache) (1) · [Objective-C](#objective-c) (1) · [PHP](#php) (9) · [Python](#python) (32) · [Ruby](#ruby) (1) · [Rust](#rust) (72) · [SCSS](#scss) (2) · [Shell](#shell) (12) · [Starlark](#starlark) (1) · [Swift](#swift) (27) · [TeX](#tex) (1) · [TypeScript](#typescript) (241) · [Vim Script](#vim-script) (1) · [Vue](#vue) (3) · [Other](#other) (26)
 
 ## Recently starred
 
 | Repository | Description | Language |
 | --- | --- | --- |
+| [bookedos/bookedos-go7](https://github.com/bookedos/bookedos-go7) | BookedOS for the Boox Go 7: a free, open source Android 17 system for e-ink, built on LineageOS, with its own display engine, Notes, Reader, Keyboard and everyday apps. No Google account needed. | [Kotlin](#kotlin) |
 | [githubnext/pdd-kit](https://github.com/githubnext/pdd-kit) | PDD Kit makes formal verification practical for software engineers by giving coding agents the skills and tools to specify, prove, and ship verified software. | [TypeScript](#typescript) |
 | [gotempsh/temps](https://github.com/gotempsh/temps) | AI-native open-source alternative to Vercel + Sentry + PostHog + Pingdom + Resend + E2B. 440+ CLI operations with drop-in skills for Claude Code, Codex & OpenCode — deployments, analytics, session replay, error tracking, OpenTelemetry, email, sandboxes & AI gateway in one self-hosted Rust binary. | [Rust](#rust) |
 | [ekesti/limn](https://github.com/ekesti/limn) | A synchronous lexical syntax highlighter. Unified, compact and self-contained. | [TypeScript](#typescript) |
@@ -23,7 +24,6 @@
 | [flexbox/MrCuisineVibeConnect](https://github.com/flexbox/MrCuisineVibeConnect) | Toque: a modern replacement interface for the Lidl Monsieur Cuisine Connect (SKMC 1200), with the official recipes, guided cooking and an AI-agent-friendly install guide. | [Kotlin](#kotlin) |
 | [rostik32/zest](https://github.com/rostik32/zest) | Fig / Kiro CLI / Amazon Q alternative: IDE-style autocomplete popup for zsh on macOS. Subcommands, options, git branches and files with descriptions in Terminal, iTerm2, Ghostty, VS Code and Cursor. Native Swift, 1,500 commands, MIT. | [Swift](#swift) |
 | [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | Secure, Fast, and Extensible Sandbox runtime for AI agents. | [Python](#python) |
-| [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) | 🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier. | [Python](#python) |
 
 ## C
 
@@ -392,6 +392,7 @@
 
 | Repository | Description |
 | --- | --- |
+| [bookedos/bookedos-go7](https://github.com/bookedos/bookedos-go7) | BookedOS for the Boox Go 7: a free, open source Android 17 system for e-ink, built on LineageOS, with its own display engine, Notes, Reader, Keyboard and everyday apps. No Google account needed. |
 | [flexbox/MrCuisineVibeConnect](https://github.com/flexbox/MrCuisineVibeConnect) | Toque: a modern replacement interface for the Lidl Monsieur Cuisine Connect (SKMC 1200), with the official recipes, guided cooking and an AI-agent-friendly install guide. |
 | [skydoves/landscapist](https://github.com/skydoves/landscapist) | 🌻 A pluggable, lightweight, highly optimized Jetpack Compose and Kotlin Multiplatform image loading library that fetches and displays network images. |
 | [juancresc/SMSHub](https://github.com/juancresc/SMSHub) | Android SMS Gateway application for sending and receiving SMS via HTTP API in Kotlin |
